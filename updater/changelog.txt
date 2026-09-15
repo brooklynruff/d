@@ -20,6 +20,12 @@ people who don't  have a clue  what they're doing and use ChatGPT to  "code"
 their infrastructure. No Name Games has and will stay on top of the competi-
 tion.
 ==================================CHANGELOG=================================
+09/15/2025:
+[!] Hello guys! I've already announced it on Discord but No Name Games is
+discontinued. This means I will no longer provide updates to the site.
+This doesn't mean the site will shutdown, it just means there will no longer
+be updates. I'm sorry, it was fun while it lasted!
+
 05/03/2026:
 [!] Hey guys! I know it's been a while. There have been some recent
 blockings of the site. Please join the Discord and read the announcements

@@ -1647,6 +1647,10 @@
     "Epstein Clicker": {
         "url": "https://cdn.jsdelivr.net/gh/brooklynruff/d@main/other/bigeclicker/index.html&html=1",
         "img": "bigeclicker.png"
+    },
+    "Skate 3": {
+        "url": "https://cdn.jsdelivr.net/gh/brooklynruff/d@main/skate/index.html&html=1",
+        "img": "skate3.jpg"
     }
   },
   "categories": {
@@ -1701,7 +1705,8 @@
         "Cuphead",
         "Retro Bowl College",
         "That's Not My Neighbor",
-        "Bad Parenting"
+        "Bad Parenting",
+        "Skate 3"
     ],
     "Newly Added/Updated": [
         "Kindergarten",
@@ -1857,7 +1862,8 @@
         "We Become What We Behold",
         "Space Waves",
         "Run 3",
-        "Epstein Clicker"
+        "Epstein Clicker",
+        "Skate 3"
     ],
     "Horror": [
         "Baldi's Basics in Education and Learning",
@@ -1962,7 +1968,8 @@
         "Raft Wars",
         "Raft Wars 2",
         "Retro Bowl College",
-        "Run 3"
+        "Run 3",
+        "Skate 3"
     ],
     "Sports": [
         "1 on 1 Basketball",
@@ -1982,7 +1989,8 @@
         "Google Baseball",
         "Baseball Bros",
         "Retro Bowl College",
-        "Football Bros"
+        "Football Bros",
+        "Skate 3"
     ],
     "Driving": [
         "Ace Gangster",
@@ -2011,7 +2019,8 @@
         "Wheely 8",
         "Madalin Stunt Cars 2",
         "Grand Theft Auto: Vice City",
-        "Escape Road"
+        "Escape Road",
+        "Skate 3"
     ],
     "Emulated": [
         "Super Mario 64 [N64 EMULATED]",

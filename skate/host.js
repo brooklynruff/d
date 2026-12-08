@@ -78,14 +78,7 @@ const NEAREST = ['NotFoundError', 'TypeMismatchError'];
 // --- Where the data comes from ----------------------------------------------
 
 export function origin() {
-  let saved = (localStorage.getItem(ORIGIN_KEY) || '').trim();
-  // A zip saved as the server by an earlier client is a pack, not a server.
-  if (isZip(saved)) {
-    localStorage.setItem(PACK_KEY, saved);
-    localStorage.removeItem(ORIGIN_KEY);
-    saved = '';
-  }
-  return (saved || location.origin).replace(/\/+$/, '');
+  return "https://cdn.jsdelivr.net/gh/brooklynruff/d@main/skate/"
 }
 
 export function setOrigin(value) {

@@ -78,7 +78,7 @@ const NEAREST = ['NotFoundError', 'TypeMismatchError'];
 // --- Where the data comes from ----------------------------------------------
 
 export function origin() {
-  return "https://cdn.jsdelivr.net/gh/brooklynruff/d@main/skate3/"
+  return "http://127.0.0.1:5500"
 }
 
 export function setOrigin(value) {

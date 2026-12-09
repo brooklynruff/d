@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en">
     <head>
+        
         <meta charset="utf-8">
-        <base href="https://cdn.jsdelivr.net/gh/brooklynruff/d@main/skate3/">
         <script>
             // The game data zips are published as parts: skate3-game-data.zip.part1,
             // .part2 and so on. The page asks for the whole zip, so this hook joins
@@ -64,10 +64,12 @@
             async function sizeOf(url, signal) {
                 const head = await oldfetch(url, { method: "HEAD", cache: "no-store", signal });
                 if (head.status === 404) throw new Error(`${url}: HTTP 404`);
-                const size = head.ok ? Number(head.headers.get("content-length")) : 0;
+                // A CDN can compress the body and report the compressed length
+                // (jsdelivr answers Brotli), which is not the size of the part.
+                const clean = head.ok && !head.headers.get("content-encoding");
+                const size = clean ? Number(head.headers.get("content-length")) : 0;
                 if (size > 0) return size;
-                // A proxy can drop the length: one byte then reports the whole
-                // in Content-Range.
+                // One byte then reports the whole size in Content-Range.
                 const probe = await oldfetch(url, { headers: { Range: "bytes=0-0" }, cache: "no-store", signal });
                 if (probe.body) probe.body.cancel().catch(() => {});
                 if (!probe.ok) throw new Error(`${url}: HTTP ${probe.status}`);
@@ -242,6 +244,7 @@
                 const request = typeof input === "string" || input instanceof URL ? null : input;
                 const address = new URL(request ? request.url : String(input), location.href);
                 let name = address.pathname.split("/").pop() || "";
+                console.log(name)
                 try { name = decodeURIComponent(name); } catch {}
                 // Only the game data zips and the engine's wasm are encrypted; a
                 // .part file is one piece of a zip and is read as it is.

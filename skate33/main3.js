@@ -541,7 +541,7 @@ async function startGame(map, name, frontEnd = false) {
     const module = import(`./pkg/skate3rust.js${BUILD}`);
     // The wasm downloads alongside the data, from the data's host if it has it.
     let engineDone = false;
-    const engine = store.engineWasm(BUILD, new URL(`./pkg/skate3rust_bg.wasm${BUILD}`, import.meta.url), (done, total, finished) => {
+    const engine = store.engineWasm(BUILD, new URL(`https://raw.githubusercontent.com/brooklynruff/d/main/skate33/pkg/skate3rust_bg.wasm${BUILD}`, import.meta.url), (done, total, finished) => {
       if (engineDone) return;
       // Shown once the game data is in; until then the two share the line.
       if (steps.get('data').state === 'done') stepBytes('engine', done, total);

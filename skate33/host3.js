@@ -494,7 +494,7 @@ export async function engineWasm(build, local, progress = () => {}) {
   const pack = hash && await gamePack().catch(() => null);
   if (pack && /^https:/.test(pack.url)) {
     try {
-      const response = await fetch(new URL(`engine/skate3rust_bg-${hash}.wasm`, pack.url));
+      const response = await fetch(new URL(`https://raw.githubusercontent.com/brooklynruff/d/main/skate33/engine/skate3rust_bg-${hash}.wasm`, pack.url));
       if (response.ok) return counted(response, progress);
     } catch {
       // Not reachable from here; the game server has it.

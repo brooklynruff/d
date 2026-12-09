@@ -116,7 +116,7 @@ let packState = null;
 // keyed by where the data came from and its version: a replaced pack or a
 // changed file on the server is downloaded again, never mixed with old data.
 const DOWNLOADS = 'skate3-downloads-v1';
-const DOWNLOAD_KEY = `${location.origin}/__skate3-downloads/`;
+const DOWNLOAD_KEY = `skate3/__skate3-downloads/`;
 // Cache Storage exists only on HTTPS pages; a server reached over plain HTTP
 // keeps its downloads in IndexedDB instead (the same calls, see idbCache).
 const cacheApi = () => typeof caches !== 'undefined' && window.isSecureContext;

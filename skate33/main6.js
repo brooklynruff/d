@@ -1,4 +1,4 @@
-import * as store from './host3.js?v=335e6b4e7f6b2';
+import * as store from './host5.js?v=335e6b4e7f6b2';
 import * as net from './net.js?v=335e6b4e7f6b';
 import * as mods from './mods.js?v=335e6b4e7f6b';
 import { createFrontend } from './frontend.js?v=335e6b4e7f6b';
